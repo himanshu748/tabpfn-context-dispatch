@@ -1,0 +1,7 @@
+Expected correct (proxy) 60477
+month 500000 finish by 33 cumulative tokens 541854
+month 500000 finish by 66 cumulative tokens 541854
+month 500000 finish by 99 cumulative tokens 541854
+week 100000 finish by 115 cumulative tokens 71800
+smallest seconds 23 score 60142
+largest seconds 423 score 60599
